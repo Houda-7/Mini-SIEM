@@ -1,8 +1,6 @@
-2026-12-14 09:10:05 | 192.168.1.10 | houda | LOGIN | SUCCESS | Connexion SSH reussie
-2026-12-14 09:15:22 | 192.168.1.12 | admin | FILE_READ | SUCCESS | Lecture fichier config
-2026-12-14 10:02:01 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
-2026-12-14 10:02:04 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
-2026-12-14 10:02:07 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
-2026-12-14 10:02:10 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
-2026-12-14 10:02:13 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
-2026-12-14 03:24:11 | 172.16.0.88 | admin | LOGIN | SUCCESS | Connexion hors horaires habituels
+2026-12-15T09:10:05 | 192.168.1.10 | alice | LOGIN | SUCCESS | Connexion normale bureau
+2026-12-15T10:02:01 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
+2026-12-15T10:02:04 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
+2026-12-15T10:02:07 | 10.0.0.45 | root | LOGIN | FAILED | Mot de passe incorrect
+2026-12-15T02:35:12 | 172.16.0.88 | admin | LOGIN | SUCCESS | Connexion hors horaires habituels
+2026-12-15T11:20:00 | 192.168.1.25 | bob | LOGOUT | SUCCESS | Deconnexion utilisateur
