@@ -1,9 +1,11 @@
 import engine.DetectionEngine;
 import java.util.List;
+import javax.swing.SwingUtilities;
 import model.Alert;
 import model.LogEvent;
 import parser.LogParser;
 import storage.AlertStorage;
+import ui.SiemDashboardFrame;
 
 public class App {
     public static void main(String[] args) {
@@ -36,5 +38,10 @@ public class App {
             }
         }
         System.out.println("=========================================");
+
+        SwingUtilities.invokeLater(() -> {
+            SiemDashboardFrame frame = new SiemDashboardFrame();
+            frame.setVisible(true);
+        });
     }
 }
